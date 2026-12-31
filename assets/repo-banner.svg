@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="NEERAJ FITNESS STUDIO — Repository Overview">
+  <rect x="1" y="1" width="1198" height="258" rx="14" fill="#111217" stroke="#2C303C" stroke-width="2"/>
+
+  <!-- Left accent bar + header -->
+  <rect x="26" y="26" width="6" height="58" rx="3" fill="#F59E0B"/>
+  <text x="46" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#F9FAFB">NEERAJ FITNESS STUDIO</text>
+  <text x="46" y="79" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#9CA3AF">Full-Stack Gym Operations, Split Builder &amp; Member Portal</text>
+
+  <!-- Right category & status pills -->
+  <rect x="802" y="34" width="220" height="32" rx="6" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <text x="912" y="55" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#D1D5DB" text-anchor="middle">NEXT.JS 16 FULL-STACK</text>
+
+  <rect x="1032" y="34" width="142" height="32" rx="6" fill="#F59E0B"/>
+  <text x="1103" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#111217" text-anchor="middle">NEERAJ YADAV</text>
+
+  <line x1="26" y1="102" x2="1174" y2="102" stroke="#252834" stroke-width="1.5"/>
+
+  <!-- 3 KPI Panels -->
+  <rect x="26" y="120" width="368" height="114" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <rect x="44" y="136" width="44" height="4" rx="2" fill="#F59E0B"/>
+  <text x="44" y="160" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF">FRAMEWORK</text>
+  <text x="44" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F9FAFB">Next.js 16 + TS</text>
+
+  <rect x="416" y="120" width="368" height="114" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <rect x="434" y="136" width="44" height="4" rx="2" fill="#01B8AA"/>
+  <text x="434" y="160" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF">STYLING &amp; CHARTS</text>
+  <text x="434" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F9FAFB">Tailwind v4 + Recharts</text>
+
+  <rect x="806" y="120" width="368" height="114" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <rect x="824" y="136" width="44" height="4" rx="2" fill="#38BDF8"/>
+  <text x="824" y="160" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF">AUTH &amp; DATA</text>
+  <text x="824" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F9FAFB">VERIFIED BUILD (21 ROUTES)</text>
+</svg>
